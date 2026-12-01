@@ -12,6 +12,9 @@
 	<a href="https://youtu.be/fShFBKTXE5k">
 	    <img src="https://liquid-glass-music-badge.vercel.app/player.svg?url=https://youtu.be/NNkX0_t21Wk" alt="Liquid glass music badge" width="500" />
 	</a>
+	<br/>
+	<br/>
+	<a href="https://git-tiers.devwoodie.com/?ref=badge"><img src="https://git-tiers.devwoodie.com/api/tier/younghyundev" alt="Git-TIERS" width="500"/></a>
 </p>
 
 
