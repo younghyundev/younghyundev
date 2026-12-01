@@ -14,7 +14,7 @@
 	</a>
 	<br/>
 	<br/>
-	<a href="https://git-tiers.devwoodie.com/?ref=badge"><img src="https://git-tiers.devwoodie.com/api/tier/younghyundev" alt="Git-TIERS" width="500"/></a>
+	<a href="https://git-tiers.devwoodie.com/?ref=badge"><img src="https://git-tiers.devwoodie.com/api/tier/younghyundev" alt="Git-TIERS"/></a>
 </p>
 
 
