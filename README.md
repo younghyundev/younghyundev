@@ -1,7 +1,7 @@
 <p align="center">
 	<picture>
 		<source media="(prefers-color-scheme: dark)" srcset="assets/cafe-night.gif" />
-		<img src="assets/cafe-day.gif" width="640" alt="younghyun's Github 가게 앞 고양이들 픽셀아트: 낮에는 벚꽃 핀 봄날, 다크 모드에서는 비 오는 밤" />
+		<img src="assets/cafe-day.gif" width="100%" alt="younghyun's Github 가게 앞 고양이들 픽셀아트: 낮에는 벚꽃 핀 봄날, 다크 모드에서는 비 오는 밤" />
 	</picture>
 </p>
 
